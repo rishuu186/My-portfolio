@@ -1,0 +1,233 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f7f8fc;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #ffffff;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #6c3b9a;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #6c3b9a;
+    transform: scale(1.05);
+}
+
+/* HERO SECTION */
+.hero {
+    height: 95vh;
+    background: linear-gradient(135deg, #d4bfff, #ffd6e8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    animation: slideUp 1.3s ease-out;
+}
+
+.hero-text span {
+    color: #6c3b9a;
+}
+
+.hero-text p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    animation: fadeIn 1.5s ease-out;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #6c3b9a;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #552b7a;
+    transform: scale(1.08);
+}
+
+/* Glowing Button */
+.glow-btn {
+    box-shadow: 0 0 15px #6c3b9a;
+}
+.glow-btn:hover {
+    box-shadow: 0 0 25px #6c3b9a;
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    font-size: 1.1rem;
+    color: #552b7a;
+    animation: bounce 1.8s infinite alternate;
+}
+
+/* SECTIONS */
+.section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.title {
+    font-size: 2.4rem;
+    color: #6c3b9a;
+    margin-bottom: 20px;
+}
+
+/* ABOUT */
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* SKILLS */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.skill {
+    background: #e9ddff;
+    padding: 14px 30px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.skill:hover {
+    transform: translateY(-6px);
+    background: #d4c8ff;
+}
+
+/* PROJECTS */
+.project-card {
+    background: white;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+}
+
+/* EDUCATION */
+.edu-card {
+    background: #ffffff;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: .3s;
+}
+
+.edu-card:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTACT */
+.contact p {
+    font-size: 1.1rem;
+    margin: 8px 0;
+}
+
+.back-top {
+    margin-top: 20px;
+    display: inline-block;
+}
+
+/* FOOTER */
+footer {
+    background: #e9ddff;
+    padding: 25px 0;
+    text-align: center;
+    color: #333;
+    margin-top: 40px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideLeft {
+    from { transform: translateX(-40px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideRight {
+    from { transform: translateX(40px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(12px); }
+}
+
+/* CLASS TRIGGERS */
+.fade-in { animation: fadeIn 1.2s ease-out; }
+.fade-in-delayed { animation: fadeIn 1.6s ease-out; }
+.slide-up { animation: slideUp 1.2s ease-out; }
+.slide-left { animation: slideLeft 1.2s ease-out; }
+.slide-right { animation: slideRight 1.2s ease-out; }
+.fade-slide-up { animation: slideUp 1.4s ease-out; }
